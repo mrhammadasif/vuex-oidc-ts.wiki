@@ -1,4 +1,4 @@
-# vuex-oidc documentation
+# vuex-oidc-ts documentation
 
 The library is available as an [npm package](https://www.npmjs.com/package/vuex-oidc-ts). oidc-client is a peer dependency. To install the package (and it's peer dependency) run:
 
